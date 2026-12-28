@@ -6,7 +6,7 @@ window.DEFAULT={
     {
      "n": "كوفتا",
      "en": "Kufta",
-     "p": 75,
+     "p": 90,
      "note": "",
      "img": "images/4.webp",
      "off": false
