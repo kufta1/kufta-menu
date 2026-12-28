@@ -14,7 +14,7 @@ window.DEFAULT={
     {
      "n": "كوفتا خبز حبة كاملة",
      "en": "Kufta Whole Wheat Bread",
-     "p": 80,
+     "p": 100,
      "note": "",
      "img": "images/5.webp",
      "off": false
